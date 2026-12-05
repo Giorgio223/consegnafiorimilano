@@ -134,6 +134,7 @@ export default function ComeFunzionaPage() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-5xl px-6 pb-16"><div className="rounded-3xl border border-black/10 bg-neutral-50 p-8"><h2 className="text-2xl font-bold">Dal bouquet al destinatario</h2><p className="mt-4 leading-8 text-neutral-600">Una volta preparati i fiori, coordiniamo il trasporto con Consegnah24, il nostro <a className="font-semibold underline underline-offset-4" href="https://www.consegnah24.it/">partner logistico a Milano</a>. La fascia effettiva dipende dalla disponibilità dell’ordine. <Link className="underline underline-offset-4" href="/blog/come-consegniamo-fiori-milano-partner-consegnah24">Leggi come lavoriamo insieme.</Link></p></div></section>
       <section className="bg-black py-24 text-white">
         <div className="mx-auto max-w-4xl px-6 text-center">
           <p className="text-sm font-semibold uppercase tracking-[0.25em] text-white/60">

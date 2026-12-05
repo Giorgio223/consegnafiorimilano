@@ -92,6 +92,7 @@ export default function ConsegnaFioriMilanoPage() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-7xl px-6 pt-12"><div className="rounded-2xl border border-black/10 bg-neutral-50 p-6"><h2 className="text-2xl font-bold">Consegne coordinate con il nostro corriere</h2><p className="mt-3 leading-7 text-neutral-700">Per la logistica ci affidiamo a Consegnah24, servizio di <a href="https://www.consegnah24.it/" className="font-semibold underline underline-offset-4">corriere espresso a Milano</a> con auto elettriche. Il partner opera anche in Area C, Area B e ZTL nel rispetto delle regole di accesso. <Link href="/blog/come-consegniamo-fiori-milano-partner-consegnah24" className="underline underline-offset-4">Scopri il nostro metodo di consegna.</Link></p></div></section>
       <section className="bg-white py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl">
