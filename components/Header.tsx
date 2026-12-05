@@ -21,7 +21,7 @@ export default function Header({ overrideLocale }: { overrideLocale?: Locale } =
   const local = (path: string) => withLocale(path, locale);
   const switchLanguage = (target: Locale) => {
     const clean = stripLocale(pathname);
-    const unsupported = ["/tracking/", "/checkout", "/admin", "/api", "/zone-consegna", "/politica-resi", "/privacy-policy", "/return-policy"].some((prefix) => clean.startsWith(prefix));
+    const unsupported = ["/tracking/", "/checkout", "/admin", "/api", "/zone-consegna", "/politica-resi", "/privacy-policy", "/return-policy", "/blog"].some((prefix) => clean.startsWith(prefix));
     if ((unsupported || (clean.startsWith("/servizi/") && !getTopic(clean.split("/")[2]))) && target !== "it") return `/${target}`;
     return withLocale(pathname, target);
   };
@@ -78,6 +78,7 @@ export default function Header({ overrideLocale }: { overrideLocale?: Locale } =
           <Link href={local("/consegna-fiori-milano")} className="transition hover:opacity-60">{copy.delivery}</Link>
           <Link href={local("/recensioni")} className="transition hover:opacity-60">{trustText[locale].reviews}</Link>
           <Link href={local("/chi-siamo")} className="transition hover:opacity-60">{trustText[locale].about}</Link>
+          {locale === "it" && <Link href="/blog" className="transition hover:opacity-60">Blog</Link>}
         </nav>
 
         <div className="flex items-center gap-2 sm:gap-3">
@@ -124,6 +125,7 @@ export default function Header({ overrideLocale }: { overrideLocale?: Locale } =
             <Link href={local("/consegna-fiori-milano")} onClick={() => setMobileOpen(false)}>{copy.delivery}</Link>
             <Link href={local("/recensioni")} onClick={() => setMobileOpen(false)}>{trustText[locale].reviews}</Link>
             <Link href={local("/chi-siamo")} onClick={() => setMobileOpen(false)}>{trustText[locale].about}</Link>
+            {locale === "it" && <Link href="/blog" onClick={() => setMobileOpen(false)}>Blog</Link>}
           </div>
         </nav>
       )}

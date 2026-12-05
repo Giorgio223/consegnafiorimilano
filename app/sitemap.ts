@@ -1,3 +1,4 @@
+import { blogPosts } from "@/data/blog";
 import {topics} from "@/data/landing-topics";
 import type { MetadataRoute } from "next";
 import { products } from "@/data/products";
@@ -23,6 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   })));
   return [
     ...localized,
+    { url: SITE_URL + "/blog", changeFrequency: "weekly" as const, priority: 0.6 },
+    ...blogPosts.map(post => ({url: SITE_URL + "/blog/" + post.slug, lastModified: post.date, changeFrequency: "monthly" as const, priority: 0.7})),
     ...["/politica-resi", "/privacy-policy", "/zone-consegna"].map((path) => ({url: `${SITE_URL}${path}`, changeFrequency: "monthly" as const, priority: 0.3})),
     ...deliveryAreas.map((area) => ({ url: `${SITE_URL}${deliveryAreaUrl(area)}`, changeFrequency: "monthly" as const, priority: 0.7 })),
     ...seoLandingPages.filter(page=>!topics.some(topic=>topic.slug===page.slug)).map((page) => ({ url: `${SITE_URL}/servizi/${page.slug}`, changeFrequency: "monthly" as const, priority: 0.7 })),
