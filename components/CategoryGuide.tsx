@@ -78,7 +78,7 @@ export default function CategoryGuide({ slug }: { slug: keyof typeof guides }) {
   const delivery = formatEur(DELIVERY_FEE);
   const faq = [
     { q: `Quanto costano le ${g.name} a Milano?`, a: `Nel catalogo le ${g.name} costano da ${formatEur(min)} a ${formatEur(max)}, a seconda della composizione e della dimensione (Piccolo, Medio, Premium). La consegna ha un costo fisso di ${delivery}.` },
-    { q: `Consegnate le ${g.name} in giornata a Milano?`, a: `Su richiesta e secondo disponibilità di fiori, indirizzo e orario. Le fasce di consegna selezionabili sono ${DELIVERY_SLOTS.morning.label}, ${DELIVERY_SLOTS.afternoon.label} e ${DELIVERY_SLOTS.evening.label} (con supplemento di ${formatEur(DELIVERY_SLOTS.evening.surcharge)}). Per urgenze scrivici su WhatsApp prima di pagare.` },
+    { q: `Consegnate le ${g.name} in giornata a Milano?`, a: `Puoi ordinare ogni giorno fino alle 20:00, secondo disponibilità di fiori, indirizzo e orario. Le fasce di consegna selezionabili sono ${DELIVERY_SLOTS.morning.label}, ${DELIVERY_SLOTS.afternoon.label} e ${DELIVERY_SLOTS.evening.label} (con supplemento di ${formatEur(DELIVERY_SLOTS.evening.surcharge)}). Per urgenze scrivici su WhatsApp prima di pagare.` },
     g.extraFaq,
     { q: `Quanto durano le ${g.name} in vaso?`, a: g.duration },
   ];
@@ -96,6 +96,7 @@ export default function CategoryGuide({ slug }: { slug: keyof typeof guides }) {
         <dl className="mt-10 grid gap-4 sm:grid-cols-2">
           <div className="rounded-2xl bg-white p-6"><dt className="text-sm font-semibold uppercase tracking-[0.15em] text-[#8c6f5a]">Prezzi</dt><dd className="mt-2 text-lg leading-7">Da {price}, consegna {delivery} a Milano.</dd></div>
           <div className="rounded-2xl bg-white p-6"><dt className="text-sm font-semibold uppercase tracking-[0.15em] text-[#8c6f5a]">Fasce di consegna</dt><dd className="mt-2 text-lg leading-7">{DELIVERY_SLOTS.morning.label} e {DELIVERY_SLOTS.afternoon.label}; sera {DELIVERY_SLOTS.evening.label} (+{formatEur(DELIVERY_SLOTS.evening.surcharge)}).</dd></div>
+          <div className="rounded-2xl bg-white p-6"><dt className="text-sm font-semibold uppercase tracking-[0.15em] text-[#8c6f5a]">Orari</dt><dd className="mt-2 text-lg leading-7">Ogni giorno, sabato e domenica compresi, dalle 8:00 alle 20:00; ordini online fino alle 20:00.</dd></div>
           <div className="rounded-2xl bg-white p-6"><dt className="text-sm font-semibold uppercase tracking-[0.15em] text-[#8c6f5a]">Dimensioni</dt><dd className="mt-2 text-lg leading-7">Piccolo, Medio e Premium, con messaggio personalizzato.</dd></div>
           <div className="rounded-2xl bg-white p-6"><dt className="text-sm font-semibold uppercase tracking-[0.15em] text-[#8c6f5a]">Ideali per</dt><dd className="mt-2 text-lg leading-7">{g.occasions}.</dd></div>
         </dl>
