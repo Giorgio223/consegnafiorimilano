@@ -14,7 +14,7 @@ export const faqByLocale: Record<Locale, {q:string; a:string}[]> = {
  { q:"Consegnate anche nelle zone ZTL di Milano?", a:"Sì, consegniamo in tutta Milano, comprese le zone ZTL. Organizziamo la consegna nel rispetto delle regole di accesso e concordiamo, se necessario, il punto di consegna." },
  { q:"Posso pagare con una carta emessa all'estero?", a:"Il checkout utilizza Stripe e può accettare carte internazionali supportate dall'emittente e dal circuito. L'esito dipende dalla banca e dai controlli di pagamento." },
  { q:"Posso ricevere una foto del bouquet prima della consegna?", a:"Puoi richiedere una foto tramite WhatsApp: la possibilità di inviarla dipende dal carico di lavoro e non è garantita." },
- { q:"È possibile la consegna in giornata?", a:"Su richiesta e secondo disponibilità di fiori, orario, indirizzo e capacità dei corrieri. Per urgenze contattaci prima di pagare." },
+ { q:"È possibile la consegna in giornata?", a:"Sì, secondo disponibilità di fiori, indirizzo e fascia scelta. Lavoriamo ogni giorno, sabato e domenica compresi, dalle 8:00 alle 20:00, e puoi ordinare fino alle 20:00. Le fasce di consegna sono 09:00–15:00, 15:00–20:00 e 20:00–23:00 (con supplemento di 10 €). Per urgenze scrivici su WhatsApp prima di pagare." },
  ],
  en: [
  {q:"Can you deliver to Milan's restricted-traffic (ZTL) areas?",a:"Yes, we deliver throughout Milan, including ZTL restricted-traffic areas. We arrange delivery in accordance with access rules and agree on a suitable handover point if needed."},

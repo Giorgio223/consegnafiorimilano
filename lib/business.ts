@@ -5,5 +5,5 @@ export const business = {
  address:"Via Arcivescovo Romilli, 13, 20139 Milano (MI), Italia",
  landline:WHATSAPP_NUMBER, email:BUSINESS_EMAIL, pec:"info@aprirep7m.it", whatsapp:WHATSAPP_NUMBER,
  latitude:undefined as number|undefined, longitude:undefined as number|undefined,
- openingHours:undefined as string[]|undefined,
+ openingHours:["Mo-Su 08:00-20:00"] as string[]|undefined,
 };
