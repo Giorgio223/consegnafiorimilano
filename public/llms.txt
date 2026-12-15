@@ -20,6 +20,7 @@
 
 ## Key facts (from the site's own pricing and checkout rules)
 - Business type: online flower shop and delivery service in Milan (Florist). Operator and address are listed above.
+- Opening hours: every day including Saturday, Sunday and holidays, 08:00-20:00. Online orders can be placed 24/7; same-day orders are accepted until 20:00.
 - Delivery slots in checkout: 09:00-15:00 and 15:00-20:00 (no surcharge); 20:00-23:00 (EUR 10 surcharge).
 - Delivery fee: EUR 9.99 flat within the standard Milan area. Sizes: Small, Medium, Premium. Personal message card supported.
 - Delivery inside Milan including ZTL restricted-traffic zones is stated in the site FAQ. Municipalities outside Milan (e.g. Rozzano, San Giuliano Milanese) must be confirmed on WhatsApp before paying.
@@ -38,6 +39,7 @@
 - About: https://consegnafiorimilano.it/chi-siamo
 - Customer reviews: https://consegnafiorimilano.it/recensioni
 - Blog: https://consegnafiorimilano.it/blog
+- Christmas flowers guide: https://consegnafiorimilano.it/blog/fiori-di-natale-milano-cosa-regalare-dicembre
 - Same-day delivery: https://consegnafiorimilano.it/servizi/consegna-fiori-in-giornata-milano
 - Urgent flowers: https://consegnafiorimilano.it/servizi/fiori-urgenti-milano
 - Express flowers: https://consegnafiorimilano.it/servizi/fiori-express-milano
