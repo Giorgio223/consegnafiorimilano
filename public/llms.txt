@@ -17,3 +17,32 @@
 - Returns: https://consegnafiorimilano.it/politica-resi
 - Privacy: https://consegnafiorimilano.it/privacy-policy
 - Sitemap: https://consegnafiorimilano.it/sitemap.xml
+
+## Key facts (from the site's own pricing and checkout rules)
+- Business type: online flower shop and delivery service in Milan (Florist). Operator and address are listed above.
+- Delivery slots in checkout: 09:00-15:00 and 15:00-20:00 (no surcharge); 20:00-23:00 (EUR 10 surcharge).
+- Delivery fee: EUR 9.99 flat within the standard Milan area. Sizes: Small, Medium, Premium. Personal message card supported.
+- Delivery inside Milan including ZTL restricted-traffic zones is stated in the site FAQ. Municipalities outside Milan (e.g. Rozzano, San Giuliano Milanese) must be confirmed on WhatsApp before paying.
+- Same-day delivery is on request and depends on flower availability, address, order time and courier capacity; confirm via WhatsApp before paying.
+- Orders can be placed online 24 hours a day; payment via Stripe (cards, Apple Pay, Google Pay).
+- Order tracking page after payment: /tracking/<session id>.
+
+## Main pages
+- Roses: https://consegnafiorimilano.it/fiori/rose
+- Peonies: https://consegnafiorimilano.it/fiori/peonie (natural season roughly late April-June)
+- Tulips: https://consegnafiorimilano.it/fiori/tulipani
+- Sunflowers: https://consegnafiorimilano.it/fiori/girasoli
+- Orchids: https://consegnafiorimilano.it/fiori/orchidee
+- Delivery zones: https://consegnafiorimilano.it/zone-consegna
+- How it works: https://consegnafiorimilano.it/come-funziona
+- About: https://consegnafiorimilano.it/chi-siamo
+- Customer reviews: https://consegnafiorimilano.it/recensioni
+- Blog: https://consegnafiorimilano.it/blog
+- Same-day delivery: https://consegnafiorimilano.it/servizi/consegna-fiori-in-giornata-milano
+- Urgent flowers: https://consegnafiorimilano.it/servizi/fiori-urgenti-milano
+- Express flowers: https://consegnafiorimilano.it/servizi/fiori-express-milano
+- Online orders 24/7: https://consegnafiorimilano.it/servizi/consegna-fiori-h24-milano
+- Milan and province: https://consegnafiorimilano.it/servizi/consegna-fiori-provincia-milano
+
+## Languages
+Pages are also available at /en, /de, /es, /fr and /ru (for example https://consegnafiorimilano.it/en).
