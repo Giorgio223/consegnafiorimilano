@@ -7,12 +7,9 @@ export function isProductSize(value: string | null | undefined): value is Produc
   return PRODUCT_SIZES.includes(value as ProductSize);
 }
 
-export function getSizePrices(basePrice: number): Record<ProductSize, number> {
-  return {
-    Piccolo: Math.max(39.99, Number((basePrice - 15).toFixed(2))),
-    Medio: Math.max(45.99, Number(basePrice.toFixed(2))),
-    Premium: Math.max(64.99, Number((basePrice + 25).toFixed(2))),
-  };
+// Listino unico: Piccolo 60, Medio 80, Premium 100 (il prezzo base del prodotto non incide).
+export function getSizePrices(_basePrice?: number): Record<ProductSize, number> {
+  return { Piccolo: 60, Medio: 80, Premium: 100 };
 }
 
 export function formatEur(value: number): string {
