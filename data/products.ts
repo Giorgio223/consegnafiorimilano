@@ -680,7 +680,82 @@ export const products: Product[] = [
     description:
       "Un bouquet scenografico di amaryllis, fiore tipico dell'inverno, per regali di Natale e Capodanno.",
   },
+  {
+    name: "Bouquet Capodanno Oro",
+    slug: "bouquet-capodanno-oro",
+    price: 72,
+    category: "Bouquet",
+    image:
+      "/images/bouquet-capodanno-oro.webp",
+    shortDescription:
+      "Rose champagne e bianche con lisianthus e rametti dorati per il Capodanno.",
+    description:
+      "Un bouquet luminoso nei toni champagne, bianco e oro, pensato per brindisi, cene di Capodanno e auguri di buon anno.",
+  },
+  {
+    name: "Bouquet Natale Bianco e Oro",
+    slug: "bouquet-natale-bianco-oro",
+    price: 68,
+    category: "Bouquet",
+    image:
+      "/images/bouquet-natale-bianco-oro.webp",
+    shortDescription:
+      "Rose bianche, pigne ed eucalipto con piccoli dettagli dorati.",
+    description:
+      "Una composizione natalizia elegante in bianco e oro, adatta a regali sobri, uffici e tavole delle feste.",
+  },
+  {
+    name: "12 Rose Rosse Natale",
+    slug: "12-rose-rosse-natale",
+    price: 89,
+    category: "Rose",
+    image:
+      "/images/12-rose-rosse-natale.webp",
+    shortDescription:
+      "Dodici rose rosse a stelo lungo con rametti di abete e nastro dorato.",
+    description:
+      "Il classico regalo romantico delle feste: rose rosse in carta verde scuro con nastro dorato e un tocco di abete.",
+  },
+  {
+    name: "Bouquet Inverno Romantico",
+    slug: "bouquet-inverno-romantico",
+    price: 64,
+    category: "Bouquet",
+    image:
+      "/images/bouquet-inverno-romantico.webp",
+    shortDescription:
+      "Rose rosa e bianche con eustoma ed eucalipto argentato.",
+    description:
+      "Un bouquet delicato nei toni del rosa e del bianco, per un pensiero romantico durante le feste.",
+  },
+  {
+    name: "Bouquet Foresta Invernale",
+    slug: "bouquet-foresta-invernale",
+    price: 58,
+    category: "Bouquet",
+    image:
+      "/images/bouquet-foresta-invernale.webp",
+    shortDescription:
+      "Abete, pigne, bacche rosse e rose bianche in carta kraft.",
+    description:
+      "Una composizione dal carattere naturale, con rametti di abete, pigne e bacche, ideale per l'atmosfera delle feste.",
+  },
+  {
+    name: "Centrotavola Natalizio",
+    slug: "centrotavola-natalizio",
+    price: 75,
+    category: "Bouquet",
+    image:
+      "/images/centrotavola-natalizio.webp",
+    shortDescription:
+      "Rose rosse, pino e bacche in una ciotola bassa con due candele bianche.",
+    description:
+      "Un centrotavola per il pranzo di Natale o la cena di Capodanno: composizione bassa, pensata per non coprire la vista tra i commensali.",
+  },
 ];
 
 export const getProduct = (slug: string) => products.find((product) => product.slug === slug);
 export const getProductsByCategory = (category: string) => products.filter((product) => product.category === category);
+
+export const winterSlugs = ["bouquet-natale-rosso","bouquet-natale-bianco-oro","bouquet-capodanno-oro","12-rose-rosse-natale","stella-di-natale","bouquet-amaryllis","bouquet-bianco-invernale","bouquet-inverno-romantico","bouquet-foresta-invernale","centrotavola-natalizio"];
+export const getWinterProducts = () => winterSlugs.map((slug) => products.find((p) => p.slug === slug)).filter((p): p is Product => Boolean(p));
