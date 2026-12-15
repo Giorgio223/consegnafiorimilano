@@ -30,11 +30,11 @@ export default async function BlogArticle({params}:Props) {
   return <><Header/><main className="bg-[#faf8f5] text-[#1f1f1f]">
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,"\\u003c")}}/>
     <article className="mx-auto max-w-6xl px-6 py-12 sm:py-20">
-      <nav aria-label="Percorso" className="mb-8 text-sm text-neutral-600"><Link href="/">Home</Link> / <Link href="/blog">Blog</Link> / Logistica</nav>
-      <header className="max-w-4xl"><p className="text-xs font-bold uppercase tracking-[0.24em] text-[#8c6f5a]">Dietro le quinte · Milano</p>
+      <nav aria-label="Percorso" className="mb-8 text-sm text-neutral-600"><Link href="/">Home</Link> / <Link href="/blog">Blog</Link> / {post.category}</nav>
+      <header className="max-w-4xl"><p className="text-xs font-bold uppercase tracking-[0.24em] text-[#8c6f5a]">{post.kicker}</p>
         <h1 className="mt-5 text-4xl font-bold leading-tight tracking-tight sm:text-6xl">{post.title}</h1>
         <p className="mt-6 text-xl leading-8 text-neutral-600">{post.description}</p>
-        <p className="mt-6 text-sm text-neutral-600">Redazione Consegna Fiori Milano · <time dateTime={post.date}>5 dicembre 2026</time></p>
+        <p className="mt-6 text-sm text-neutral-600">Redazione Consegna Fiori Milano · <time dateTime={post.date}>{post.dateLabel}</time></p>
       </header>
       <Image src={post.image} alt={post.imageAlt} width={1200} height={900} priority className="mt-10 aspect-[16/9] w-full rounded-[2rem] object-cover"/>
       <div className="mt-12 grid gap-12 lg:grid-cols-[250px_minmax(0,1fr)]">
