@@ -3,6 +3,9 @@ export const deliveryPost = {
   title: "Come consegniamo i fiori a Milano: dal bouquet alla porta con Consegnah24",
   description: "Dietro le quinte della consegna fiori a Milano: preparazione dei bouquet, logistica urbana, consegne in giornata e collaborazione con il corriere Consegnah24.",
   date: "2026-12-05",
+  dateLabel: "5 dicembre 2026",
+  kicker: "Dietro le quinte · Milano",
+  category: "Logistica",
   image: "/images/come-funziona.webp",
   imageAlt: "Preparazione di una composizione floreale per la consegna a Milano",
   sections: [
@@ -61,4 +64,54 @@ export const deliveryPost = {
     { q: "Come posso organizzare una consegna per San Valentino?", a: "Scegli il bouquet in anticipo, verifica la disponibilità della data e fornisci indirizzo, nominativo e fascia oraria completa." }
   ]
 };
-export const blogPosts = [deliveryPost];
+export const winterPost = {
+  slug: "fiori-di-natale-milano-cosa-regalare-dicembre",
+  title: "Fiori di Natale a Milano: cosa regalare a dicembre e come farli durare",
+  description: "Stella di Natale, amaryllis, rose rosse e bouquet invernali: guida ai fiori di dicembre per regali e decorazioni, con consigli di cura e informazioni sulla consegna a Milano durante le feste.",
+  date: "2026-12-15",
+  dateLabel: "15 dicembre 2026",
+  kicker: "Guida stagionale · Dicembre",
+  category: "Fiori di stagione",
+  image: "/images/bouquet-natale-rosso.webp",
+  imageAlt: "Bouquet natalizio di rose rosse, amaryllis e rametti di abete con nastro dorato",
+  sections: [
+    { id: "perche", title: "Perché i fiori sono un regalo di Natale che funziona", paragraphs: [
+      "A dicembre i regali si moltiplicano, ma non tutti restano nella memoria. Un bouquet o una pianta fiorita hanno un vantaggio semplice: portano colore e profumo in casa proprio quando le giornate sono corte e il cielo di Milano è grigio. Sono anche un pensiero adatto a chi riceve già molti oggetti e preferisce qualcosa di vivo.",
+      "Il Natale è inoltre un periodo in cui si fanno visita a parenti, amici e colleghi: una composizione floreale è un omaggio elegante da portare a una cena, da spedire a chi non si riesce a raggiungere di persona o da lasciare in ufficio per ringraziare un team."
+    ]},
+    { id: "stagione", title: "Quali fiori e piante scegliere a dicembre", paragraphs: [
+      "Tra le piante simbolo del periodo c'è la stella di Natale (Euphorbia pulcherrima), originaria del Messico. Le parti rosse, bianche o rosate che sembrano petali sono in realtà foglie modificate, chiamate brattee; i veri fiori sono i piccoli bottoni gialli al centro. È una pianta da vaso, quindi dura più di un bouquet se curata bene.",
+      "Un altro protagonista dell'inverno è l'amaryllis (Hippeastrum), che nasce da un bulbo e produce steli alti con grandi fiori a tromba, spesso rossi o bianchi. Tagliato e messo in vaso, lo stelo cavo ha bisogno di un po' di sostegno, ma l'effetto scenografico è notevole.",
+      "Le rose rosse restano la scelta più richiesta per chi vuole un regalo romantico anche a Natale, mentre i bouquet in toni bianchi e verdi, con eucalipto e rametti di abete, si abbinano facilmente a tavole e ambienti sobri."
+    ]},
+    { id: "chi", title: "Come scegliere in base a chi riceve il regalo", paragraphs: [
+      "Per un partner funzionano rose rosse o un bouquet con amaryllis e verde invernale. Per i genitori o i nonni può essere più pratica una pianta come la stella di Natale, che dura settimane. Per un collega o un cliente, una composizione sobria in bianco e verde è raramente fuori luogo.",
+      "Se non conosci i gusti del destinatario, scegli toni neutri e una dimensione media: è più facile da sistemare in qualsiasi casa e meno impegnativa di un grande bouquet. Puoi sempre aggiungere un messaggio personale che accompagni il regalo."
+    ]},
+    { id: "stella", title: "Come curare una stella di Natale", paragraphs: [
+      "La stella di Natale teme il freddo: tienila in un ambiente luminoso ma senza sole diretto, lontano da correnti d'aria e da finestre gelide, e non esporla a temperature inferiori a circa 10 gradi. Fai attenzione anche ai caloriferi, che seccano l'aria e le foglie.",
+      "Annaffia con moderazione, solo quando la parte superiore del terriccio è asciutta, e svuota sempre il sottovaso per evitare ristagni, la causa più comune di foglie che cadono. La linfa può irritare la pelle: se hai animali domestici, tieni la pianta fuori dalla loro portata."
+    ]},
+    { id: "bouquet", title: "Come far durare un bouquet invernale", paragraphs: [
+      "Appena il bouquet arriva, accorcia gli steli di uno o due centimetri con un taglio obliquo, togli le foglie che finirebbero sott'acqua e usa un vaso pulito con acqua fresca. Cambia l'acqua ogni due giorni e tieni i fiori lontano da termosifoni, camini e dalla frutta matura.",
+      "In inverno il riscaldamento domestico accorcia la vita dei fiori recisi: una stanza più fresca e senza sole diretto aiuta. In condizioni normali rose e amaryllis durano in genere da una a due settimane, a seconda della temperatura e delle cure."
+    ]},
+    { id: "consegna", title: "Consegna fiori a Milano durante le feste", paragraphs: [
+      "Il nostro servizio è attivo ogni giorno, sabato e domenica compresi, con orario di lavoro dalle 8:00 alle 20:00. Puoi ordinare online fino alle 20:00 e scegliere la fascia di consegna: dalle 9:00 alle 15:00, dalle 15:00 alle 20:00 oppure in serata dalle 20:00 alle 23:00 con un supplemento di 10 euro. La consegna a domicilio a Milano ha un costo fisso di 9,99 euro.",
+      "Nei giorni a ridosso di Natale e Capodanno la richiesta aumenta: ordina con qualche giorno di anticipo per avere la data e la fascia che preferisci. Per consegne urgenti nello stesso giorno, la disponibilità dipende dai fiori, dall'indirizzo e dall'orario, quindi scrivici su WhatsApp prima di pagare."
+    ]},
+    { id: "checklist", title: "Checklist per un regalo senza imprevisti", paragraphs: [
+      "Controlla che indirizzo, civico e CAP siano corretti, indica il nome sul citofono e un recapito telefonico del destinatario e, se il regalo è una sorpresa, scegli una fascia in cui è probabile che qualcuno sia in casa o in ufficio. Se la consegna è in centro, ricordati che alcune zone hanno regole di accesso: segnalalo nelle note dell'ordine.",
+      "Dopo il pagamento puoi seguire lo stato dell'ordine dalla pagina di tracking. Se hai bisogno di aiuto nella scelta, puoi sfogliare le pagine di rose, peonie e bouquet oppure scriverci su WhatsApp."
+    ]}
+  ],
+  faqs: [
+    { q: "Quali fiori si regalano a Natale?", a: "I più scelti sono la stella di Natale, l'amaryllis, le rose rosse e i bouquet in toni bianchi e verdi con rametti di abete ed eucalipto. La scelta dipende dalla persona e dall'occasione." },
+    { q: "Fino a che ora posso ordinare per una consegna in giornata a Milano?", a: "Puoi ordinare online fino alle 20:00, ogni giorno. La consegna in giornata dipende da disponibilità dei fiori, indirizzo e fascia scelta: per urgenze scrivici su WhatsApp prima di pagare." },
+    { q: "Consegnate a Natale, Santo Stefano e Capodanno?", a: "Lavoriamo ogni giorno, sabato e domenica compresi, dalle 8:00 alle 20:00. Per i giorni festivi consigliamo di ordinare in anticipo e di confermare la fascia su WhatsApp." },
+    { q: "Quanto costa la consegna dei fiori a Milano?", a: "La consegna a domicilio ha un costo fisso di 9,99 euro; la fascia serale dalle 20:00 alle 23:00 prevede un supplemento di 10 euro." },
+    { q: "Quanto dura una stella di Natale?", a: "Con luce adeguata, temperatura sopra i 10 gradi circa e annaffiature moderate può restare decorativa per diverse settimane." }
+  ]
+};
+
+export const blogPosts = [winterPost, deliveryPost];

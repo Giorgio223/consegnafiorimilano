@@ -632,6 +632,54 @@ export const products: Product[] = [
     description:
       "Una proposta premium pensata per chi desidera un regalo elegante e memorabile.",
   },
+  {
+    name: "Bouquet Natale Rosso",
+    slug: "bouquet-natale-rosso",
+    price: 69,
+    category: "Bouquet",
+    image:
+      "/images/bouquet-natale-rosso.webp",
+    shortDescription:
+      "Bouquet natalizio con rose rosse, amaryllis e rametti di abete.",
+    description:
+      "Una composizione di dicembre in toni rossi e verdi, pensata per regali di Natale, cene delle feste e decorazioni della tavola.",
+  },
+  {
+    name: "Bouquet Bianco Invernale",
+    slug: "bouquet-bianco-invernale",
+    price: 66,
+    category: "Bouquet",
+    image:
+      "/images/bouquet-bianco-invernale.webp",
+    shortDescription:
+      "Rose e lisianthus bianchi con eucalipto e rametti di pino.",
+    description:
+      "Un bouquet elegante in bianco e verde, adatto a regali sobri, uffici e occasioni invernali.",
+  },
+  {
+    name: "Stella di Natale",
+    slug: "stella-di-natale",
+    price: 45,
+    category: "Bouquet",
+    image:
+      "/images/stella-di-natale.webp",
+    shortDescription:
+      "Stella di Natale rossa in vaso con nastro dorato.",
+    description:
+      "La pianta simbolo delle feste, in vaso, per un regalo che resta decorativo per diverse settimane se curata correttamente.",
+  },
+  {
+    name: "Bouquet Amaryllis",
+    slug: "bouquet-amaryllis",
+    price: 62,
+    category: "Bouquet",
+    image:
+      "/images/bouquet-amaryllis.webp",
+    shortDescription:
+      "Amaryllis rossi e bianchi con eucalipto e rametti di pino.",
+    description:
+      "Un bouquet scenografico di amaryllis, fiore tipico dell'inverno, per regali di Natale e Capodanno.",
+  },
 ];
 
 export const getProduct = (slug: string) => products.find((product) => product.slug === slug);
