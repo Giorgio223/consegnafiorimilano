@@ -21,7 +21,7 @@ export default function Blog() {
       <p className="mt-5 max-w-2xl text-lg leading-8 text-neutral-600">Dietro ogni bouquet c'è una storia. Scopri come nasce un regalo, come arriva a destinazione e come scegliere i fiori per le tue occasioni.</p>
       <div className="mt-12 grid gap-8">{blogPosts.map(post => <article key={post.slug} className="overflow-hidden rounded-[2rem] border border-black/10 bg-white shadow-sm md:grid md:grid-cols-2">
         <Image src={post.image} alt={post.imageAlt} width={1200} height={900} className="aspect-[4/3] h-full w-full object-cover"/>
-        <div className="p-8 sm:p-12"><p className="text-xs font-bold uppercase tracking-widest text-[#8c6f5a]">Dietro le quinte · <time dateTime={post.date}>5 dicembre 2026</time></p>
+        <div className="p-8 sm:p-12"><p className="text-xs font-bold uppercase tracking-widest text-[#8c6f5a]">{post.kicker} · <time dateTime={post.date}>{post.dateLabel}</time></p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight"><Link href={"/blog/"+post.slug}>{post.title}</Link></h2>
           <p className="mt-5 leading-7 text-neutral-600">{post.description}</p>
           <Link className="mt-8 inline-block rounded-full bg-black px-6 py-3 font-semibold text-white" href={"/blog/"+post.slug}>Leggi l'articolo →</Link>
