@@ -4,3 +4,15 @@
 html, body { margin: 0; background: #ffffff; color: var(--foreground); font-family: Arial, Helvetica, sans-serif; }
 a { text-underline-offset: 3px; }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+
+/* Festive theme: Natale e Capodanno */
+.festive-bar{background:linear-gradient(90deg,#7a1520,#a31f2d 50%,#7a1520);color:#fff;text-align:center;font-size:13px;line-height:1.4;padding:8px 14px;border-bottom:2px solid #d4af37}
+.festive-bar p{margin:0}
+.festive-bar span{color:#f3d36b}
+.festive-bar a{color:#f3d36b;font-weight:700;text-decoration:underline;white-space:nowrap}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:40}
+.snow span{position:absolute;top:-12px;border-radius:9999px;background:#fff;box-shadow:0 0 4px rgba(120,150,190,.55);animation-name:cfm-snow;animation-timing-function:linear;animation-iteration-count:infinite}
+@keyframes cfm-snow{0%{transform:translate3d(0,-12px,0)}50%{transform:translate3d(18px,50vh,0)}100%{transform:translate3d(-8px,105vh,0)}}
+@media (prefers-reduced-motion:reduce){.snow{display:none}}
+.festive-section{background:linear-gradient(180deg,#fff7f3,#fff);border-top:3px solid #a31f2d;border-bottom:1px solid rgba(212,175,55,.45)}
+.festive-eyebrow{color:#a31f2d!important}

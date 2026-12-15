@@ -9,6 +9,7 @@ import SeoFaq from "@/components/SeoFaq";
 import ReviewsSection from "@/components/ReviewsSection";
 import BenefitsSection from "@/components/BenefitsSection";
 import { formatEur, getSizePrices } from "@/data/pricing";
+import { getWinterProducts } from "@/data/products";
 
 const featuredProducts = [
   {
@@ -169,6 +170,27 @@ export default function Home() {
               Bouquet freschi preparati con cura e consegnati direttamente a
               domicilio.
             </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="festive-section py-20" aria-labelledby="natale-title">
+        <div className="mx-auto max-w-7xl px-6">
+          <p className="festive-eyebrow text-sm font-semibold uppercase tracking-[0.25em]">Natale e Capodanno 2026</p>
+          <h2 id="natale-title" className="mt-4 max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">Fiori di Natale e Capodanno a Milano</h2>
+          <p className="mt-5 max-w-3xl text-lg leading-8 text-neutral-600">Bouquet natalizi, stelle di Natale, amaryllis e centrotavola per le feste. Lavoriamo ogni giorno dalle 8:00 alle 20:00, puoi ordinare fino alle 20:00 e scegliere la fascia di consegna fino alle 23:00. <Link className="underline" href="/blog/fiori-di-natale-milano-cosa-regalare-dicembre">Leggi la guida ai fiori di dicembre</Link>.</p>
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+            {getWinterProducts().map((product) => (
+              <article key={product.slug} className="overflow-hidden rounded-3xl border border-[#a31f2d]/15 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+                <Link href={`/prodotti/${product.slug}`} aria-label={product.name}>
+                  <Image width={800} height={600} src={product.image} alt={`${product.name} con consegna a Milano`} className="aspect-[4/3] w-full object-cover" loading="lazy" />
+                </Link>
+                <div className="p-5">
+                  <h3 className="text-lg font-bold leading-6"><Link href={`/prodotti/${product.slug}`}>{product.name}</Link></h3>
+                  <p className="mt-2 text-sm font-semibold text-[#a31f2d]">{`Da ${formatEur(getSizePrices(product.price).Piccolo)}`}</p>
+                </div>
+              </article>
+            ))}
           </div>
         </div>
       </section>

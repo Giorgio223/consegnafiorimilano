@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 import CookieConsent from "@/components/CookieConsent";
 import WhatsAppShare from "@/components/WhatsAppShare";
+import FestiveBar from "@/components/FestiveBar";
+import Snow from "@/components/Snow";
 import { business } from "@/lib/business";
 import { locales } from "@/lib/i18n";
 import { SEO_KEYWORDS, SITE_NAME, SITE_URL, WHATSAPP_NUMBER, BUSINESS_EMAIL } from "@/lib/site";
@@ -102,6 +104,8 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
       </head>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
+        <FestiveBar />
+        <Snow />
         {children}
         <WhatsAppShare />
         <CookieConsent />
