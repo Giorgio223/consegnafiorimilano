@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import Header from "@/components/Header";
+import CategoryGuide from "@/components/CategoryGuide";
 export const metadata: Metadata = {
   title: "Rose a Domicilio Milano | Consegna Rose Milano",
   description:
@@ -180,6 +181,8 @@ export default function RoseCategoryPage() {
           </div>
         </div>
       </section>
+
+      <CategoryGuide slug="rose" />
 
       <footer className="bg-white">
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-10 text-sm text-neutral-600 md:flex-row md:justify-between">
