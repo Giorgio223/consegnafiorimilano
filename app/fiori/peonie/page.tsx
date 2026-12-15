@@ -1,3 +1,4 @@
+import { formatEur, getSizePrices } from "@/data/pricing";
 import { languageAlternates } from "@/lib/i18n";
 import Image from "next/image";
 import type { Metadata } from "next";
@@ -98,7 +99,7 @@ export default function PeonieCategoryPage() {
                     <h2 className="text-xl font-bold">{product.name}</h2>
 
                     <span className="whitespace-nowrap font-semibold">
-                      {product.price}
+                      {`Da ${formatEur(getSizePrices().Piccolo)}`}
                     </span>
                   </div>
 
